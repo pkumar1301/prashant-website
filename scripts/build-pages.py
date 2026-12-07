@@ -181,6 +181,65 @@ def case_card(c, full=True):
       </article>"""
 
 
+def star(cases):
+    """The seven decisions as points on a star. Panels are plain HTML, so the
+    page reads fine without JavaScript; main.js turns them into tabs."""
+    import math
+    n, cx, cy = len(cases), 280, 224
+
+    def pt(i, r):
+        a = -math.pi / 2 + i * 2 * math.pi / n
+        return cx + math.cos(a) * r, cy + math.sin(a) * r
+
+    shape = " ".join("%.1f,%.1f %.1f,%.1f" % (*pt(i, 165), *pt(i + .5, 67)) for i in range(n))
+    weave = " ".join("%.1f,%.1f" % pt(i * 3, 165) for i in range(n))
+    points, panels = [], []
+    for i, c in enumerate(cases):
+        d, slug = c["decision"], c["slug"]
+        x, y = pt(i, 165)
+        side = "top" if y < cy - 120 else ("left" if x < cx - 60 else ("right" if x > cx + 60 else "bottom"))
+        points.append(
+            f'<button type="button" class="star-point star-point--{side}" role="tab" id="point-{e(slug)}" '
+            f'aria-controls="story-{e(slug)}" aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}" '
+            f'data-x="{x:.1f}" data-y="{y:.1f}" style="--x:{100 * x / 560:.2f}%;--y:{100 * y / 460:.2f}%">'
+            f'<span class="star-num">{i + 1}</span><span class="star-label">{e(d["label"])}</span></button>'
+        )
+        panels.append(f"""
+        <article class="decision" id="story-{e(slug)}" role="tabpanel" aria-labelledby="point-{e(slug)}" tabindex="0">
+          <p class="decision-meta">{e(c['company'])}, {e(c['year'])}</p>
+          <h3>{e(d['title'])}</h3>
+          <dl>
+            <dt>The choice I faced</dt><dd>{e(d['choice'])}</dd>
+            <dt>What I decided</dt><dd>{e(d['decided'])}</dd>
+            <dt>What happened</dt><dd>{e(d['happened'])}</dd>
+          </dl>
+          <a href="#{e(slug)}">Read the full case</a>
+        </article>""")
+    x0, y0 = pt(0, 165)
+    return f"""
+    <section class="star" aria-label="Seven decisions">
+      <div class="star-stage">
+        <div class="star-wrap">
+          <svg viewBox="0 0 560 460" aria-hidden="true">
+            <circle cx="280" cy="224" r="208" fill="none" stroke="#b3b6ce" stroke-opacity=".25" stroke-dasharray="2 8"/>
+            <circle cx="280" cy="224" r="195" fill="none" stroke="#b3b6ce" stroke-opacity=".2"/>
+            <circle cx="280" cy="224" r="102" fill="none" stroke="#b3b6ce" stroke-opacity=".16"/>
+            <polygon points="{shape}" fill="#b3b6ce" fill-opacity=".1" stroke="#c9cde2" stroke-width="1.5"/>
+            <polygon points="{weave}" fill="none" stroke="#c9cde2" stroke-width=".9" opacity=".5"/>
+            <line class="star-ray" x1="280" y1="224" x2="{x0:.1f}" y2="{y0:.1f}" stroke="#ffffff" opacity=".7"/>
+            <circle cx="280" cy="224" r="5" fill="#ffffff"/>
+            <circle cx="280" cy="224" r="14" fill="none" stroke="#ffffff" opacity=".6"/>
+          </svg>
+          <div class="star-points" role="tablist" aria-label="Seven decisions">
+            {"".join(points)}
+          </div>
+        </div>
+      </div>
+      <div class="star-details">{"".join(panels)}
+      </div>
+    </section>"""
+
+
 def build_card(b, heading="h2"):
     links = "".join(
         f'<a href="{e(l["url"])}" target="_blank" rel="noopener">{e(l["label"])}</a>' for l in b.get("links", [])
@@ -370,10 +429,12 @@ def about():
 
 
 def work():
-    body = page_intro("Selected work", "Seven products, and what changed because of them.",
-                      "One card per case: the problem, what I did and the result.")
+    body = page_intro("Selected work", "Seven decisions and what followed.",
+                      "Choose a point on the star to read the decision. Every case is set out in full below it.")
+    body += star(SITE["case_studies"])
+    body += '\n    <h2 class="sub-head">The seven cases in full</h2>'
     body += '\n    <div class="cases">' + "".join(case_card(c) for c in SITE["case_studies"]) + "\n    </div>"
-    inner("/work/", "Selected work", "Case studies from Amazon, Grupo Oesia, HICX and Crafting Tomorrow: the problem, what Prashant Kumar did and the result.", body)
+    inner("/work/", "Selected work", "Seven decisions from Amazon, HICX, Grupo Oesia and Crafting Tomorrow: the choice, what Prashant Kumar decided and what happened.", body)
 
 
 def experience():
@@ -391,16 +452,16 @@ def experience():
         </li>""")
     body = page_intro("Experience", "17+ years across product, data and AI.",
                       "Four countries, from a business intelligence team in Delhi to running a product P&L in Madrid.")
-    body += (
-        '\n    <figure class="journey">'
-        '\n      <a href="/assets/career-journey.webp" target="_blank" rel="noopener" aria-label="Open the career map at full size">'
-        '\n        <img src="/assets/career-journey.webp" srcset="/assets/career-journey-768.webp 768w, /assets/career-journey.webp 1536w" sizes="(max-width: 760px) 100vw, 1320px"'
-        ' alt="An illustrated map of the route: Tata Consultancy Services in Delhi, 2009 to 2015; Movinga in Berlin, 2015 to 2016; Amazon in Madrid, 2016 to 2021; HICX in London, 2021 to 2022; a coffee shop in Madrid, 2022 to 2023; Grupo Oesia in Madrid, 2023 to 2025; then two branches, Crafting Tomorrow from 2026 and MIT Sloan in Cambridge, class of 2027."'
-        ' width="1536" height="1024">'
-        '\n      </a>'
-        '\n      <figcaption>Delhi, Berlin, Madrid, London, and now Cambridge. Tap the map to open it full size.</figcaption>'
-        '\n    </figure>'
+    stops = "".join(
+        f'<li class="{"is-branch" if j.get("branch") else ""}"><span class="journey-place">{e(j["place"])}</span><span class="journey-detail">{e(j["detail"])}</span></li>'
+        for j in SITE["journey"]
     )
+    route = "; ".join(f'{j["place"]}, {j["detail"].replace(" · ", ", ")}' for j in SITE["journey"])
+    body += f"""
+    <figure class="journey">
+      <img src="/assets/career-journey.webp" alt="An illustrated map of the route: {e(route)}." width="1536" height="1024">
+    </figure>
+    <ol class="journey-list" aria-label="Career route">{stops}</ol>"""
     body += f'\n    <ol class="roles roles--full">{"".join(items)}\n    </ol>\n    <p class="page-more"><a href="{CV}" download>Download the CV as a PDF</a></p>'
     inner("/experience/", "Experience", "Prashant Kumar's career: Crafting Tomorrow, Grupo Oesia, HICX, Amazon, Movinga and Tata Consultancy Services.", body)
 

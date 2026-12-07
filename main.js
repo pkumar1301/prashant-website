@@ -65,3 +65,36 @@
     })
   }
 })()
+
+// Work page: the seven decisions on the star behave as tabs. Without this
+// script every decision is shown, one after another.
+;(() => {
+  const tabs = [...document.querySelectorAll('.star-point')]
+  if (!tabs.length) return
+  document.documentElement.classList.add('js')
+  const ray = document.querySelector('.star-ray')
+  const panels = tabs.map((t) => document.getElementById(t.getAttribute('aria-controls')))
+
+  const select = (i, focus) => {
+    tabs.forEach((t, n) => {
+      const on = n === i
+      t.setAttribute('aria-selected', String(on))
+      t.tabIndex = on ? 0 : -1
+      panels[n].hidden = !on
+    })
+    if (ray) { ray.setAttribute('x2', tabs[i].dataset.x); ray.setAttribute('y2', tabs[i].dataset.y) }
+    if (focus) tabs[i].focus()
+  }
+
+  tabs.forEach((t, i) => t.addEventListener('click', () => select(i)))
+  tabs[0].parentElement.addEventListener('keydown', (ev) => {
+    const i = tabs.indexOf(document.activeElement)
+    if (i < 0) return
+    const n = tabs.length
+    const to = { ArrowRight: (i + 1) % n, ArrowDown: (i + 1) % n, ArrowLeft: (i - 1 + n) % n, ArrowUp: (i - 1 + n) % n, Home: 0, End: n - 1 }[ev.key]
+    if (to === undefined) return
+    ev.preventDefault()
+    select(to, true)
+  })
+  select(0)
+})()

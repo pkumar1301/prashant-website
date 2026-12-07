@@ -167,7 +167,14 @@
           "B2B",
           "Experimentation",
           "Conversion"
-        ]
+        ],
+        "decision": {
+          "label": "Checkout",
+          "title": "Put checkout on one page and let buyers change each choice independently",
+          "choice": "Business customers had to get through five pages to order. Some left before they finished.",
+          "decided": "We worked with Engineering, Design, Invoicing and Billing to rebuild checkout and A/B-test it before launch.",
+          "happened": "Conversion rose from 67% to 72%, adding $57M in annual revenue."
+        }
       },
       {
         "slug": "ml-pricing",
@@ -181,7 +188,14 @@
           "Applied AI",
           "Pricing",
           "Retail"
-        ]
+        ],
+        "decision": {
+          "label": "Pricing",
+          "title": "Use machine learning to price 17,000 products in real time",
+          "choice": "Margins were thin on low-cost goods, and the catalog was too large to price by hand.",
+          "decided": "I led the product work on a system that updated prices automatically across a catalog too large to price by hand.",
+          "happened": "The system added $9M in annual net profit."
+        }
       },
       {
         "slug": "small-quantity-purchasing",
@@ -195,35 +209,14 @@
           "Retail",
           "Unit economics",
           "Experimentation"
-        ]
-      },
-      {
-        "slug": "agentic-platform",
-        "title": "Building AI agents for Zaragoza and Galicia",
-        "company": "Grupo Oesia",
-        "year": "2024–2025",
-        "problem": "Public agencies and other customers needed AI agents they could run on their own infrastructure, where they could keep their data on site.",
-        "what_i_did": "I worked with a seven-person product team to build a platform customers could install without an internet connection. We could build a new agent in under four weeks. Oesia’s benchmark for comparable work was up to three months.",
-        "result": "Zaragoza City Hall awarded Oesia the contract in November 2025. Zésar went live in June 2026, after I left. It gives the city’s 727,000 residents voice and text answers about more than 700 municipal procedures and cites each answer’s source. The project included multilingual kiosks at tourist sites. The Xunta de Galicia signed a separate contract for a system planned for 2027 in a region of 2.7 million people.",
-        "tags": [
-          "Agentic AI",
-          "On-premises",
-          "Public sector"
-        ]
-      },
-      {
-        "slug": "oesia-knowledge-manager",
-        "title": "A knowledge assistant that cites its sources",
-        "company": "Grupo Oesia",
-        "year": "2024–2025",
-        "problem": "People needed a way to check where an AI-generated answer came from before acting on it.",
-        "what_i_did": "I secured board funding for our first AI product team and took Oesia Knowledge Manager from concept to launch in 10 months. We combined a knowledge graph, Graph RAG, retrieval grounding and fine-tuning so the assistant could answer from verified sources and cite them. I worked with UX designers and set the subscription pricing.",
-        "result": "A leading Spanish bank’s customer support team piloted the assistant. The pilot led to a contract, and the product went into production.",
-        "tags": [
-          "Generative AI",
-          "Graph RAG",
-          "Pricing"
-        ]
+        ],
+        "decision": {
+          "label": "Small Orders",
+          "title": "Test smaller orders against what customers bought across Amazon",
+          "choice": "Customers sometimes had to buy more than they needed to meet minimum order quantities.",
+          "decided": "We tested whether changes in other purchases made up for discounts on smaller orders, then rolled out the change in stages in Italy and Spain.",
+          "happened": "The wider EU rollout added more than $85M in annual revenue."
+        }
       },
       {
         "slug": "hicx-zero-to-one",
@@ -237,7 +230,56 @@
           "0 to 1",
           "Enterprise SaaS",
           "Team building"
-        ]
+        ],
+        "decision": {
+          "label": "Building HICX",
+          "title": "Build a product function around an existing engineering team",
+          "choice": "HICX had an engineering team and a supplier management product. It needed a product function and a shared roadmap.",
+          "decided": "As the first product hire, I worked with the founders on the roadmap, hired senior product and design staff, and led the rebuild of the stack and interface.",
+          "happened": "We fixed more than 100 defects. HICX won Fortune 500 customers including Lenovo and Unilever."
+        }
+      },
+      {
+        "slug": "agentic-platform",
+        "title": "Building AI agents for Zaragoza and Galicia",
+        "company": "Grupo Oesia",
+        "year": "2024–2025",
+        "problem": "Public agencies and other customers needed AI agents they could run on their own infrastructure, where they could keep their data on site.",
+        "what_i_did": "I worked with a seven-person product team to build a platform customers could install without an internet connection. We could build a new agent in under four weeks. Oesia’s benchmark for comparable work was up to three months.",
+        "result": "Zaragoza City Hall awarded Oesia the contract in November 2025. Zésar went live in June 2026, after I left. It gives the city’s 727,000 residents voice and text answers about more than 700 municipal procedures and cites each answer’s source. The project included multilingual kiosks at tourist sites. The Xunta de Galicia signed a separate contract for a system planned for 2027 in a region of 2.7 million people.",
+        "tags": [
+          "Agentic AI",
+          "On-premises",
+          "Public sector"
+        ],
+        "decision": {
+          "label": "On-Premises AI",
+          "title": "Build AI agents that public agencies can run on their own infrastructure",
+          "choice": "Public agencies needed AI agents they could run on their own infrastructure while keeping their data on site.",
+          "decided": "We built an on-premises platform that customers could install without an internet connection.",
+          "happened": "Zaragoza City Hall and the Xunta de Galicia awarded contracts. Zaragoza’s service went live in June 2026."
+        }
+      },
+      {
+        "slug": "oesia-knowledge-manager",
+        "title": "A knowledge assistant that cites its sources",
+        "company": "Grupo Oesia",
+        "year": "2024–2025",
+        "problem": "People needed a way to check where an AI-generated answer came from before acting on it.",
+        "what_i_did": "I secured board funding for our first AI product team and took Oesia Knowledge Manager from concept to launch in 10 months. We combined a knowledge graph, Graph RAG, retrieval grounding and fine-tuning so the assistant could answer from verified sources and cite them. I worked with UX designers and set the subscription pricing.",
+        "result": "A leading Spanish bank’s customer support team piloted the assistant. The pilot led to a contract, and the product went into production.",
+        "tags": [
+          "Generative AI",
+          "Graph RAG",
+          "Pricing"
+        ],
+        "decision": {
+          "label": "Cited Answers",
+          "title": "Make AI answers traceable to verified sources",
+          "choice": "A support team needed to check the source of an AI answer before acting on it.",
+          "decided": "I secured board funding for our first AI product team. We built a knowledge assistant that could cite the sources behind its answers.",
+          "happened": "A Spanish bank’s pilot led to a contract, and the product went into production."
+        }
       },
       {
         "slug": "janused",
@@ -251,7 +293,14 @@
           "Applied AI",
           "Compliance",
           "Startup"
-        ]
+        ],
+        "decision": {
+          "label": "JanusED",
+          "title": "Host JanusED in the EU and build compliance mapping into the product",
+          "choice": "Regulated organizations needed to train staff with AI while controlling where their data was hosted.",
+          "decided": "We built automated mapping against the EU AI Act and frameworks from the OECD and UNESCO.",
+          "happened": "Curriculum Hub is in production. The Analytical Engine and Grouse Super-RAG are in pilot."
+        }
       }
     ],
     "portfolio": [
@@ -425,6 +474,42 @@
       "linkedin": "https://www.linkedin.com/in/pkumarpmleader",
       "github": "https://github.com/pkumar1301",
       "location": "Cambridge, MA"
-    }
+    },
+    "journey": [
+      {
+        "place": "TCS",
+        "detail": "Delhi · 2009–2015"
+      },
+      {
+        "place": "Movinga",
+        "detail": "Berlin · 2015–2016"
+      },
+      {
+        "place": "Amazon",
+        "detail": "Madrid · 2016–2021"
+      },
+      {
+        "place": "HICX",
+        "detail": "London · 2021–2022"
+      },
+      {
+        "place": "Coffee shop",
+        "detail": "Madrid · 2022–2023"
+      },
+      {
+        "place": "Grupo Oesia",
+        "detail": "Madrid · 2023–2025"
+      },
+      {
+        "place": "Crafting Tomorrow",
+        "detail": "2026–present",
+        "branch": true
+      },
+      {
+        "place": "MIT Sloan",
+        "detail": "Cambridge · MBA class of 2027",
+        "branch": true
+      }
+    ]
   }
 }
