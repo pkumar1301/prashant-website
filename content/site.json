@@ -322,32 +322,6 @@
             "url": "https://github.com/pkumar1301/emberhollow"
           }
         ]
-      },
-      {
-        "name": "Financial Accounting Game",
-        "status": "Teaching tool, 2026",
-        "url": "",
-        "description": "I built this game around the way financial accounting is taught in MIT Sloan’s 15.511. Players start with the balance sheet equation and finish with two past final exams.",
-        "decision": "From the first level, you have to decide how a transaction changes the balance sheet and explain why. If you get it wrong, the game walks through your reasoning with you.",
-        "specs": [
-          "Grades written answers and gives feedback on the reasoning",
-          "Built as a reusable agent skill"
-        ],
-        "links": [],
-        "note": "Not public yet."
-      },
-      {
-        "name": "Cohort career platform",
-        "status": "Prototype, 2026",
-        "url": "",
-        "description": "I built a directory prototype for the Sloan Fellows Careers Committee. The idea is simple. Find a classmate who has done the work you are curious about, then ask them a specific question.",
-        "decision": "I used synthetic profiles for the prototype. Loading real profiles would require institutional approval, and the import script checks for it.",
-        "specs": [
-          "Postgres with 22 row-level-security policies",
-          "Synthetic personas on a reserved domain, so test mail can never be delivered"
-        ],
-        "links": [],
-        "note": "Private prototype. The test profiles are synthetic."
       }
     ],
     "mit_sloan": {

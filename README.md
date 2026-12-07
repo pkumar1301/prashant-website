@@ -25,7 +25,9 @@ python3 -m http.server 4173
 - Keep new claims to what he has published or approved.
 - Portfolio builds are the `portfolio` list in `site.json`. A build with an
   `image` gets a picture card (960x720 `.webp` in `assets/`); one without goes
-  under "Teaching tools and prototypes". Jungle Soldier 3D is left out on purpose.
+  under "Teaching tools and prototypes". Left out on purpose: Jungle Soldier 3D,
+  and the Financial Accounting Game and Cohort career platform (they use
+  proprietary data).
 - The downloadable CV is `assets/cv/Prashant-Kumar-CV.pdf`: the executive search
   ("Agreed Format") CV with the phone number removed. Replace the file to update it.
 - Articles are hand-written HTML in `articles/`; their nav matches the generated pages.

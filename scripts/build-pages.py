@@ -401,9 +401,10 @@ def portfolio():
     body = page_intro("Portfolio", "Things I build outside work.",
                       "I build small projects to try ideas for myself. The games and the almanac run in your browser; the code for each is on GitHub.")
     body += '\n    <ul class="builds">' + "".join(build_card(b) for b in shown) + "\n    </ul>"
-    body += '\n    <h2 class="sub-head">Teaching tools and prototypes</h2>'
-    body += '\n    <ul class="builds builds--text">' + "".join(build_card(b, "h3") for b in text) + "\n    </ul>"
-    inner("/portfolio/", "Portfolio", "Personal builds by Prashant Kumar: a fantasy basketball auction model, the World Cup Almanac, two browser games and two prototypes.", body)
+    if text:
+        body += '\n    <h2 class="sub-head">Teaching tools and prototypes</h2>'
+        body += '\n    <ul class="builds builds--text">' + "".join(build_card(b, "h3") for b in text) + "\n    </ul>"
+    inner("/portfolio/", "Portfolio", "Personal builds by Prashant Kumar: a fantasy basketball auction model, the World Cup Almanac and two browser games.", body)
 
 
 def mit():
