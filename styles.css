@@ -1001,3 +1001,10 @@ a.item-source:hover { text-decoration: underline; }
 .roles--full .role-when p { margin: 0; font-size: 14px; color: var(--ink-3); max-width: none; }
 .roles .role-points li { display: list-item; padding: 0; border: 0; }
 main.page > section { padding-inline: 0; }
+
+/* experience page: the career map */
+.journey { margin: 0 0 clamp(48px, 7vw, 88px); }
+.journey a { display: block; }
+.journey img { width: 100%; height: auto; border-radius: 2px; }
+.journey figcaption { margin-top: 12px; font-size: 14px; color: var(--ink-3); }
+@media (min-width: 761px) { .journey figcaption { display: none; } }

@@ -391,6 +391,16 @@ def experience():
         </li>""")
     body = page_intro("Experience", "17+ years across product, data and AI.",
                       "Four countries, from a business intelligence team in Delhi to running a product P&L in Madrid.")
+    body += (
+        '\n    <figure class="journey">'
+        '\n      <a href="/assets/career-journey.webp" target="_blank" rel="noopener" aria-label="Open the career map at full size">'
+        '\n        <img src="/assets/career-journey.webp" srcset="/assets/career-journey-768.webp 768w, /assets/career-journey.webp 1536w" sizes="(max-width: 760px) 100vw, 1320px"'
+        ' alt="An illustrated map of the route: Tata Consultancy Services in Delhi, 2009 to 2015; Movinga in Berlin, 2015 to 2016; Amazon in Madrid, 2016 to 2021; HICX in London, 2021 to 2022; a coffee shop in Madrid, 2022 to 2023; Grupo Oesia in Madrid, 2023 to 2025; then two branches, Crafting Tomorrow from 2026 and MIT Sloan in Cambridge, class of 2027."'
+        ' width="1536" height="1024">'
+        '\n      </a>'
+        '\n      <figcaption>Delhi, Berlin, Madrid, London, and now Cambridge. Tap the map to open it full size.</figcaption>'
+        '\n    </figure>'
+    )
     body += f'\n    <ol class="roles roles--full">{"".join(items)}\n    </ol>\n    <p class="page-more"><a href="{CV}" download>Download the CV as a PDF</a></p>'
     inner("/experience/", "Experience", "Prashant Kumar's career: Crafting Tomorrow, Grupo Oesia, HICX, Amazon, Movinga and Tata Consultancy Services.", body)
 
