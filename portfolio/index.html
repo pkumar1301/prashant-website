@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Portfolio | Prashant Kumar</title>
+  <meta name="description" content="Personal builds by Prashant Kumar: a fantasy basketball auction model, the World Cup Almanac, two browser games and two prototypes.">
+  <link rel="canonical" href="https://www.pkumarpmleader.com/portfolio/">
+  <meta name="theme-color" content="#eeeff4">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.pkumarpmleader.com/portfolio/">
+  <meta property="og:title" content="Portfolio | Prashant Kumar">
+  <meta property="og:description" content="Personal builds by Prashant Kumar: a fantasy basketball auction model, the World Cup Almanac, two browser games and two prototypes.">
+  <meta property="og:image" content="https://www.pkumarpmleader.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="page-head">
+    <div class="page-head-inner">
+      <a class="page-mark" href="/" aria-label="Prashant Kumar, home">PK</a>
+      <nav aria-label="Pages">
+        <ul>
+        <li><a href="/work/">Work</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/experience/">Experience</a></li>
+        <li><a href="/portfolio/" aria-current="page">Portfolio</a></li>
+        <li><a href="/mit-sloan/">MIT Sloan</a></li>
+        <li><a href="/teaching/">Teaching</a></li>
+        <li><a href="/articles/">Writing</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="page-intro">
+      <p class="page-kicker">Portfolio</p>
+      <h1>Things I build outside work.</h1>
+      <p class="page-lede">I build small projects to try ideas for myself. The games and the almanac run in your browser; the code for each is on GitHub.</p>
+    </div>
+
+    <ul class="builds">
+        <li class="build">
+          <a class="build-media" href="https://github.com/pkumar1301/fantasy-auction-model" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/portfolio-fantasy-auction.webp" alt="" width="960" height="720" loading="lazy"></a>
+          <p class="build-meta">MIT 15.071 team project · Python, Claude</p>
+          <h2 class="build-title"><a href="https://github.com/pkumar1301/fantasy-auction-model" target="_blank" rel="noopener">Fantasy basketball auction model</a></h2>
+          <p class="build-desc">Predicts NBA stats from 30 seasons of box scores and the text of official injury reports, then prices every player for a 14-team auction draft. In 1,000 simulated auctions it added 7 to 11 roto points over a room bidding on benchmark projections. A Claude assistant on top answers what-if questions mid-draft.</p>
+          <p class="build-desc">Built with Gaspard Cheng, Caleb Drake and Elliot Forman.</p>
+          <p class="build-links"><a href="https://github.com/pkumar1301/fantasy-auction-model" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </li>
+        <li class="build">
+          <a class="build-media" href="https://worldcupalmanac.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/portfolio-world-cup-almanac.webp" alt="" width="960" height="720" loading="lazy"></a>
+          <p class="build-meta">Live · Python, JavaScript</p>
+          <h2 class="build-title"><a href="https://worldcupalmanac.netlify.app/" target="_blank" rel="noopener">World Cup Almanac</a></h2>
+          <p class="build-desc">An archive of every men’s FIFA World Cup from 1930 to 2026, with standings, scorers and knockout brackets. I built a model that estimates each team’s chances of winning.</p>
+          <p class="build-desc">Match results are the most consistently available open data I could use across the games the model needs. I use them to calculate Elo ratings. The site explains where coverage is thin.</p>
+          <ul class="build-specs"><li>Elo ratings over roughly 49,000 men&#x27;s internationals since 1872</li><li>Poisson goal model fitted by maximum likelihood</li><li>50,000 simulated tournaments per forecast</li><li>Every dataset exportable as CSV</li></ul>
+          <p class="build-links"><a href="https://worldcupalmanac.netlify.app/" target="_blank" rel="noopener">Open the almanac</a><a href="https://github.com/pkumar1301/world-cup-almanac" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </li>
+        <li class="build">
+          <a class="build-media" href="https://pkumar1301.github.io/Arcade_Archer/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/portfolio-jungle-soldier.webp" alt="" width="960" height="720" loading="lazy"></a>
+          <p class="build-meta">Browser game · JavaScript, Three.js</p>
+          <h2 class="build-title"><a href="https://pkumar1301.github.io/Arcade_Archer/" target="_blank" rel="noopener">Jungle Soldier</a></h2>
+          <p class="build-desc">A run-and-gun campaign of 36 stages across six zones, with 16 weapons, a shop between levels and a final boss. I built it with Codex and Claude to get hands-on with both tools, and each recent release passes a scripted test run before it ships.</p>
+          <p class="build-links"><a href="https://pkumar1301.github.io/Arcade_Archer/" target="_blank" rel="noopener">Play in your browser</a><a href="https://github.com/pkumar1301/Arcade_Archer" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </li>
+        <li class="build">
+          <a class="build-media" href="https://pkumar1301.github.io/emberhollow/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/portfolio-emberhollow.webp" alt="" width="960" height="720" loading="lazy"></a>
+          <p class="build-meta">Strategy game, in progress · JavaScript, Python</p>
+          <h2 class="build-title"><a href="https://pkumar1301.github.io/emberhollow/" target="_blank" rel="noopener">Emberhollow: The Last Hearth</a></h2>
+          <p class="build-desc">Rebuild a village and hold it through raids and a three-wave invasion. Every battle is settled by a Python engine that runs inside the browser through Pyodide. It&#x27;s playable through Level 4; more encounters are coming.</p>
+          <p class="build-links"><a href="https://pkumar1301.github.io/emberhollow/" target="_blank" rel="noopener">Play in your browser</a><a href="https://github.com/pkumar1301/emberhollow" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </li>
+    </ul>
+    <h2 class="sub-head">Teaching tools and prototypes</h2>
+    <ul class="builds builds--text">
+        <li class="build build--text">
+          
+          <p class="build-meta">Teaching tool, 2026</p>
+          <h3 class="build-title">Financial Accounting Game</h3>
+          <p class="build-desc">I built this game around the way financial accounting is taught in MIT Sloan’s 15.511. Players start with the balance sheet equation and finish with two past final exams.</p>
+          <p class="build-desc">From the first level, you have to decide how a transaction changes the balance sheet and explain why. If you get it wrong, the game walks through your reasoning with you.</p>
+          <ul class="build-specs"><li>Grades written answers and gives feedback on the reasoning</li><li>Built as a reusable agent skill</li></ul>
+          <p class="build-note">Not public yet.</p>
+        </li>
+        <li class="build build--text">
+          
+          <p class="build-meta">Prototype, 2026</p>
+          <h3 class="build-title">Cohort career platform</h3>
+          <p class="build-desc">I built a directory prototype for the Sloan Fellows Careers Committee. The idea is simple. Find a classmate who has done the work you are curious about, then ask them a specific question.</p>
+          <p class="build-desc">I used synthetic profiles for the prototype. Loading real profiles would require institutional approval, and the import script checks for it.</p>
+          <ul class="build-specs"><li>Postgres with 22 row-level-security policies</li><li>Synthetic personas on a reserved domain, so test mail can never be delivered</li></ul>
+          <p class="build-note">Private prototype. The test profiles are synthetic.</p>
+        </li>
+    </ul>
+  </main>
+
+  <footer class="footer">
+    <p>Prashant Kumar, 2026</p>
+    <p><a href="/assets/cv/Prashant-Kumar-CV.pdf" download>Download CV</a> · <a href="https://www.linkedin.com/in/pkumarpmleader" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/pkumar1301" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+  <div class="dock" role="group" aria-label="Contact actions">
+    <a class="dock-btn dock-btn--solid" href="/prashant-kumar.vcf" download>Save contact</a>
+    <button type="button" class="dock-btn" data-share><span>Share</span></button>
+  </div>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,456 @@
+{
+  "site": {
+    "meta": {
+      "site_title": "Prashant Kumar | Product leadership in AI and e-commerce",
+      "meta_description": "Prashant Kumar builds AI products and leads product teams. Previously at Amazon, Grupo Oesia and HICX. MIT Sloan Fellow, Class of 2027.",
+      "og_description": "At Amazon, my team turned five checkout pages into one. At Grupo Oesia, I built an AI platform that won two government contracts.",
+      "domain": "pkumarpmleader.com",
+      "language": "en-US"
+    },
+    "home": {
+      "headline": "I build AI products that make it into production.",
+      "subheadline": "I am an MIT Sloan Fellow with 17+ years across product, data and AI, including at Amazon, Grupo Oesia and HICX.",
+      "positioning": "At Grupo Oesia, I ran the Digital Products business and took two AI products from board approval to signed contracts.",
+      "stats": [
+        {
+          "value": "67% to 72%",
+          "label": "Amazon Business EU checkout conversion after we went from five pages to one"
+        },
+        {
+          "value": "$57M",
+          "label": "Additional annual revenue from the redesigned checkout"
+        },
+        {
+          "value": "2",
+          "label": "Government contracts for the on-premises AI agent platform my team built at Grupo Oesia"
+        },
+        {
+          "value": "17% to 30%",
+          "label": "EBITDA margin at Grupo Oesia’s Digital Products division, which grew at a 25% compound annual rate"
+        },
+        {
+          "value": "$9M a year",
+          "label": "Net profit from using machine learning to price 17,000 products at Amazon"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "See selected work",
+          "target": "/work/"
+        },
+        {
+          "label": "Download CV",
+          "target": "/assets/cv/Prashant-Kumar-CV.pdf"
+        },
+        {
+          "label": "Get in touch",
+          "target": "/contact/"
+        }
+      ],
+      "now": [
+        "I am finishing my Sloan Fellows MBA at MIT in May 2027 and pursuing certificates in Finance and Product Management.",
+        "From January to May 2027, I will work with DIRECTV through MIT’s Product Management Lab. We will explore how customers compare free and paid streaming options and prototype a video marketplace.",
+        "I lead product part-time at Crafting Tomorrow, where we are building JanusED, an AI platform hosted in the EU.",
+        "I teach product management at IE Business School. At EU Business School, I teach AI and product management."
+      ],
+      "availability": "I am available for product leadership roles in the US from June 2027 and open to relocating."
+    },
+    "about": {
+      "long_bio": [
+        "I am a third-generation engineer. I studied electronics and communication at Manipal Institute of Technology and spent six years in data and business intelligence at Tata Consultancy Services. I started as an associate analyst and became a solution consultant, working with teams at Microsoft, Royal Bank of Scotland and DHL.",
+        "I moved to Berlin to work at startups that were building products around data. That is how I found product management, almost by accident. At Movinga, an online marketplace for home moves, I started the data and analytics team.",
+        "Amazon came next. I spent almost five years there, first in Luxembourg and then in Madrid. In Retail, I worked on how we priced 17,000 products and made it possible to buy smaller quantities of everyday goods. At Amazon Business, our team turned a five-page checkout into one. EU conversion went from 67% to 72%.",
+        "I was the first product hire at HICX, where I built the product and technology function. Then I opened a franchised coffee shop in Madrid. I picked the site, worked with suppliers and set prices. Every line of the P&L was mine.",
+        "At Grupo Oesia, I ran the Digital Products division and made the case to the board for funding the company’s first AI product team. We shipped a knowledge assistant that cites its sources. We also built a platform that could run AI agents on a customer’s own infrastructure, which won contracts in Zaragoza and Galicia.",
+        "Today I am at MIT Sloan and lead product part-time at Crafting Tomorrow. I teach at IE Business School and EU Business School and have spoken at TEDxIEMadrid. I speak English and Hindi natively and work in Spanish."
+      ],
+      "short_bio": "Prashant Kumar is an MIT Sloan Fellow and product leader in applied AI. He led Digital Products at Grupo Oesia, where his team built an on-premises AI platform that won two government contracts. At Amazon, he led the redesign of the Amazon Business EU checkout and launched machine-learning pricing in Retail. He teaches at IE Business School and EU Business School and has spoken at TEDxIEMadrid.",
+      "one_line_bio": "AI product leader and MIT Sloan Fellow. Previously at Amazon and Grupo Oesia."
+    },
+    "experience": [
+      {
+        "company": "Crafting Tomorrow",
+        "title": "Founding Product Lead (part-time)",
+        "location": "Madrid and remote",
+        "dates": "Feb 2026 – Present",
+        "summary": "I lead product part-time at this pre-seed AI company alongside my MBA at MIT Sloan. I work with the other founders on JanusED, a platform for organizations that need to train their staff and meet rules about how their data is handled.",
+        "highlights": [
+          "I helped take JanusED from concept to market. All three parts are hosted in the EU. Curriculum Hub is in production, and the Analytical Engine and Grouse Super-RAG are in pilot.",
+          "We built a way to map requirements from the EU AI Act and frameworks from the OECD and UNESCO so teams can see where gaps remain across business units.",
+          "I built automated test agents that caught defects before launch."
+        ]
+      },
+      {
+        "company": "Grupo Oesia",
+        "title": "Head of Digital Products",
+        "location": "Madrid, Spain",
+        "dates": "Jul 2023 – Dec 2025",
+        "summary": "I owned the Digital Products division’s P&L at a technology consulting group with 4,000+ employees and $340M+ in annual revenue. I had five direct reports. One led a 22-person delivery team.",
+        "highlights": [
+          "Digital Products was the company’s fastest-growing business, with a compound annual growth rate of 25%. Its EBITDA margin rose from 17% to 30%.",
+          "I secured board funding for four product initiatives, including the company’s first AI product team and the roadmap for INSTER’s low-Earth-orbit satellite antennas.",
+          "I built the on-premises AI agent platform with a seven-person product team. We could build new agents in under four weeks. The platform won contracts with Zaragoza City Hall and the Xunta de Galicia.",
+          "We launched Oesia Knowledge Manager, the company’s first AI product, in 10 months. It cites a source for each answer. A pilot with a leading Spanish bank’s customer support team led to a contract.",
+          "I wrote the business cases and set subscription prices for two products. I also drew up a five-year AI roadmap to protect $11M in annual revenue.",
+          "I managed Gacela, the group’s software for nursing care, and planned where AI could help."
+        ]
+      },
+      {
+        "company": "Kumar Dominguez S.L.",
+        "title": "Founder and Managing Partner",
+        "location": "Madrid, Spain",
+        "dates": "Apr 2022 – Jun 2023",
+        "summary": "I opened and ran a franchised coffee shop in Madrid. I chose the site, funded the buildout, set prices and managed suppliers. I led a team of 8+ and owned the P&L.",
+        "highlights": []
+      },
+      {
+        "company": "HICX",
+        "title": "Head of Product Management",
+        "location": "London, UK",
+        "dates": "Apr 2021 – Mar 2022",
+        "summary": "I was the first product hire at HICX, a supplier management software company with about 200 employees and $5M+ in annual recurring revenue.",
+        "highlights": [
+          "I built the product and technology function. I hired a product director, senior program manager, senior UX designer and software development manager. I led a ten-person team through two engineering managers.",
+          "The founders and I agreed on a multi-year roadmap. We rebuilt the technology stack and the product interface, fixed more than 100 defects and raised NPS from 4 to 7.",
+          "I helped win customers including Lenovo and Unilever. Those wins brought in $1.3M in implementation revenue and more than $800K in annual recurring revenue."
+        ]
+      },
+      {
+        "company": "Amazon",
+        "title": "Senior Product Manager",
+        "location": "Madrid, Spain",
+        "dates": "Sep 2016 – Mar 2021",
+        "summary": "I worked on global checkout for Amazon Business and on a Retail catalog of more than 2 million products in Italy and Spain. In Retail, I managed up to six direct reports.",
+        "highlights": [
+          "I led the move from five checkout pages to one with a team of 10 engineers and partners in Design, Invoicing and Billing. After A/B testing and launch, EU conversion went from 67% to 72%, adding $57M in annual revenue.",
+          "I launched a new global address form. Successful deliveries rose by 4%, saving more than $34M a year in logistics costs.",
+          "I tested small-quantity purchasing in Italy and Spain before rolling it out across Amazon EU Retail. It added more than $85M in annual revenue.",
+          "I launched a machine-learning system that priced 17,000 products in real time and added $9M in annual net profit.",
+          "I automated the work of adding new products and onboarding wholesalers. Productivity rose by 40% and pricing errors fell by 20% across Amazon EU Retail.",
+          "I introduced Tableau reporting for Amazon Marketplace EU and led the move from Oracle to Redshift."
+        ]
+      },
+      {
+        "company": "Movinga",
+        "title": "Vice President, Data Products",
+        "location": "Berlin, Germany",
+        "dates": "Nov 2015 – Aug 2016",
+        "summary": "I joined the Berlin moving marketplace as one of its first 50 employees and started its Data and Analytics team.",
+        "highlights": [
+          "We built a machine-learning model that showed which channels brought in more than 90% of new customers. The marketing team used it to cut spending by 40%.",
+          "I worked with data scientists on forecasting and pricing. Operational throughput rose by 35%."
+        ]
+      },
+      {
+        "company": "Tata Consultancy Services",
+        "title": "Solution Consultant",
+        "location": "Delhi, India",
+        "dates": "Feb 2009 – Jul 2015",
+        "summary": "I started as an associate analyst and moved through four levels in data and business intelligence.",
+        "highlights": [
+          "I led a 22-person support engineering team for Microsoft.",
+          "I rebuilt Royal Bank of Scotland’s reporting infrastructure so executives could run their own reports. For DHL, I built a SQL Server data platform."
+        ]
+      }
+    ],
+    "case_studies": [
+      {
+        "slug": "amazon-business-checkout",
+        "title": "How we took Amazon Business checkout from five pages to one",
+        "company": "Amazon Business EU",
+        "year": "2019–2021",
+        "problem": "Business customers had to move through five pages to place an order. Some left before they finished.",
+        "what_i_did": "I worked with 10 engineers and partners in Design, Invoicing and Billing to put address, payment and delivery choices on a single page. We let customers change each choice independently. We A/B-tested the new checkout before launch. I also piloted unlimited checkout with selected customers and wrote the proposal to rebuild the underlying checkout systems.",
+        "result": "EU conversion went from 67% to 72%. The lift held after rollout and added $57M in annual revenue.",
+        "tags": [
+          "E-commerce",
+          "B2B",
+          "Experimentation",
+          "Conversion"
+        ]
+      },
+      {
+        "slug": "ml-pricing",
+        "title": "Pricing 17,000 products in real time",
+        "company": "Amazon Retail FMCG, Italy and Spain",
+        "year": "2016–2019",
+        "problem": "Margins on low-cost consumer goods were thin, and the catalog was too large to price by hand.",
+        "what_i_did": "I led the product work on a machine-learning system that could update prices automatically in real time.",
+        "result": "The system priced 17,000 products and added $9M a year in net profit.",
+        "tags": [
+          "Applied AI",
+          "Pricing",
+          "Retail"
+        ]
+      },
+      {
+        "slug": "small-quantity-purchasing",
+        "title": "Letting Amazon customers buy smaller quantities",
+        "company": "Amazon Retail FMCG",
+        "year": "2016–2019",
+        "problem": "Customers had to buy certain low-cost items in minimum quantities, even when they needed fewer.",
+        "what_i_did": "I started with customer research and A/B tests, then rolled out the change in stages in Italy and Spain. We looked at whether discounts on small orders paid off through what those customers bought elsewhere on Amazon.",
+        "result": "The phased launch was followed by a rollout across Amazon EU Retail. The change added more than $85M in annual revenue.",
+        "tags": [
+          "Retail",
+          "Unit economics",
+          "Experimentation"
+        ]
+      },
+      {
+        "slug": "agentic-platform",
+        "title": "Building AI agents for Zaragoza and Galicia",
+        "company": "Grupo Oesia",
+        "year": "2024–2025",
+        "problem": "Public agencies and other customers needed AI agents they could run on their own infrastructure, where they could keep their data on site.",
+        "what_i_did": "I worked with a seven-person product team to build a platform customers could install without an internet connection. We could build a new agent in under four weeks. Oesia’s benchmark for comparable work was up to three months.",
+        "result": "Zaragoza City Hall awarded Oesia the contract in November 2025. Zésar went live in June 2026, after I left. It gives the city’s 727,000 residents voice and text answers about more than 700 municipal procedures and cites each answer’s source. The project included multilingual kiosks at tourist sites. The Xunta de Galicia signed a separate contract for a system planned for 2027 in a region of 2.7 million people.",
+        "tags": [
+          "Agentic AI",
+          "On-premises",
+          "Public sector"
+        ]
+      },
+      {
+        "slug": "oesia-knowledge-manager",
+        "title": "A knowledge assistant that cites its sources",
+        "company": "Grupo Oesia",
+        "year": "2024–2025",
+        "problem": "People needed a way to check where an AI-generated answer came from before acting on it.",
+        "what_i_did": "I secured board funding for our first AI product team and took Oesia Knowledge Manager from concept to launch in 10 months. We combined a knowledge graph, Graph RAG, retrieval grounding and fine-tuning so the assistant could answer from verified sources and cite them. I worked with UX designers and set the subscription pricing.",
+        "result": "A leading Spanish bank’s customer support team piloted the assistant. The pilot led to a contract, and the product went into production.",
+        "tags": [
+          "Generative AI",
+          "Graph RAG",
+          "Pricing"
+        ]
+      },
+      {
+        "slug": "hicx-zero-to-one",
+        "title": "Building the product team at HICX",
+        "company": "HICX",
+        "year": "2021–2022",
+        "problem": "HICX had an engineering team and a supplier management product. It still needed a product management function.",
+        "what_i_did": "As the first product hire, I worked with the founders to decide where to take the product. I hired senior product and design staff and led the rebuild of the technology stack and interface.",
+        "result": "We fixed more than 100 defects and raised NPS from 4 to 7. HICX won Fortune 500 customers including Lenovo and Unilever.",
+        "tags": [
+          "0 to 1",
+          "Enterprise SaaS",
+          "Team building"
+        ]
+      },
+      {
+        "slug": "janused",
+        "title": "Building JanusED for organizations with strict data rules",
+        "company": "Crafting Tomorrow",
+        "year": "2026–present",
+        "problem": "Organizations in regulated industries want to train staff and use AI while keeping control of their data.",
+        "what_i_did": "I lead product design and strategy for JanusED part-time. We built automated mapping against the EU AI Act and frameworks from the OECD and UNESCO.",
+        "result": "Curriculum Hub is in production. The Analytical Engine and Grouse Super-RAG retrieval service are in pilot. We host all three in the EU.",
+        "tags": [
+          "Applied AI",
+          "Compliance",
+          "Startup"
+        ]
+      }
+    ],
+    "portfolio": [
+      {
+        "name": "Fantasy basketball auction model",
+        "status": "MIT 15.071 team project · Python, Claude",
+        "image": "/assets/portfolio-fantasy-auction.webp",
+        "description": "Predicts NBA stats from 30 seasons of box scores and the text of official injury reports, then prices every player for a 14-team auction draft. In 1,000 simulated auctions it added 7 to 11 roto points over a room bidding on benchmark projections. A Claude assistant on top answers what-if questions mid-draft.",
+        "credit": "Built with Gaspard Cheng, Caleb Drake and Elliot Forman.",
+        "links": [
+          {
+            "label": "Code on GitHub",
+            "url": "https://github.com/pkumar1301/fantasy-auction-model"
+          }
+        ]
+      },
+      {
+        "name": "World Cup Almanac",
+        "status": "Live · Python, JavaScript",
+        "image": "/assets/portfolio-world-cup-almanac.webp",
+        "description": "An archive of every men’s FIFA World Cup from 1930 to 2026, with standings, scorers and knockout brackets. I built a model that estimates each team’s chances of winning.",
+        "decision": "Match results are the most consistently available open data I could use across the games the model needs. I use them to calculate Elo ratings. The site explains where coverage is thin.",
+        "specs": [
+          "Elo ratings over roughly 49,000 men's internationals since 1872",
+          "Poisson goal model fitted by maximum likelihood",
+          "50,000 simulated tournaments per forecast",
+          "Every dataset exportable as CSV"
+        ],
+        "links": [
+          {
+            "label": "Open the almanac",
+            "url": "https://worldcupalmanac.netlify.app/"
+          },
+          {
+            "label": "Code on GitHub",
+            "url": "https://github.com/pkumar1301/world-cup-almanac"
+          }
+        ]
+      },
+      {
+        "name": "Jungle Soldier",
+        "status": "Browser game · JavaScript, Three.js",
+        "image": "/assets/portfolio-jungle-soldier.webp",
+        "description": "A run-and-gun campaign of 36 stages across six zones, with 16 weapons, a shop between levels and a final boss. I built it with Codex and Claude to get hands-on with both tools, and each recent release passes a scripted test run before it ships.",
+        "links": [
+          {
+            "label": "Play in your browser",
+            "url": "https://pkumar1301.github.io/Arcade_Archer/"
+          },
+          {
+            "label": "Code on GitHub",
+            "url": "https://github.com/pkumar1301/Arcade_Archer"
+          }
+        ]
+      },
+      {
+        "name": "Emberhollow: The Last Hearth",
+        "status": "Strategy game, in progress · JavaScript, Python",
+        "image": "/assets/portfolio-emberhollow.webp",
+        "description": "Rebuild a village and hold it through raids and a three-wave invasion. Every battle is settled by a Python engine that runs inside the browser through Pyodide. It's playable through Level 4; more encounters are coming.",
+        "links": [
+          {
+            "label": "Play in your browser",
+            "url": "https://pkumar1301.github.io/emberhollow/"
+          },
+          {
+            "label": "Code on GitHub",
+            "url": "https://github.com/pkumar1301/emberhollow"
+          }
+        ]
+      },
+      {
+        "name": "Financial Accounting Game",
+        "status": "Teaching tool, 2026",
+        "url": "",
+        "description": "I built this game around the way financial accounting is taught in MIT Sloan’s 15.511. Players start with the balance sheet equation and finish with two past final exams.",
+        "decision": "From the first level, you have to decide how a transaction changes the balance sheet and explain why. If you get it wrong, the game walks through your reasoning with you.",
+        "specs": [
+          "Grades written answers and gives feedback on the reasoning",
+          "Built as a reusable agent skill"
+        ],
+        "links": [],
+        "note": "Not public yet."
+      },
+      {
+        "name": "Cohort career platform",
+        "status": "Prototype, 2026",
+        "url": "",
+        "description": "I built a directory prototype for the Sloan Fellows Careers Committee. The idea is simple. Find a classmate who has done the work you are curious about, then ask them a specific question.",
+        "decision": "I used synthetic profiles for the prototype. Loading real profiles would require institutional approval, and the import script checks for it.",
+        "specs": [
+          "Postgres with 22 row-level-security policies",
+          "Synthetic personas on a reserved domain, so test mail can never be delivered"
+        ],
+        "links": [],
+        "note": "Private prototype. The test profiles are synthetic."
+      }
+    ],
+    "mit_sloan": {
+      "degree": "Sloan Fellows MBA, expected May 2027 (STEM-designated). Pursuing the Finance and Product Management certificates.",
+      "projects": [
+        "Starting in January 2027, I will work with DIRECTV through the Product Management Lab. Our team will develop a product strategy, roadmap and prototypes for a marketplace where customers can compare and buy streaming options. The project runs through May.",
+        "15.071, The AI Edge, covers machine learning, deep learning and LLM agents."
+      ],
+      "roles": [
+        "Advisor, Sloan Product Management Club",
+        "Vice President, Sloan Robotics Club",
+        "Sloan Tech Summit organizing committee, leading work on topics and speakers",
+        "Member, Sloan Fellows Careers Committee",
+        "Admissions Peer Program",
+        "Teach AI to fellow Sloan Fellows",
+        "Play for the MIT cricket team"
+      ]
+    },
+    "education": [
+      {
+        "school": "MIT Sloan School of Management",
+        "degree": "Sloan Fellows MBA",
+        "dates": "Jun 2026 – May 2027"
+      },
+      {
+        "school": "IE Business School",
+        "degree": "MBA in Strategy, Beta Gamma Sigma Honor Society",
+        "dates": "Nov 2013 – Dec 2014"
+      },
+      {
+        "school": "Manipal Institute of Technology",
+        "degree": "BE, Electronics and Communication",
+        "dates": "Sep 2003 – May 2008"
+      }
+    ],
+    "teaching_speaking": {
+      "teaching": [
+        "I have taught product management at IE Business School as an adjunct professor since January 2018.",
+        "I have taught AI and product management at EU Business School as an adjunct professor since June 2025."
+      ],
+      "speaking": [
+        {
+          "text": "TEDx speaker, TEDxIEMadrid.",
+          "title": "Full immersion virtual reality: at the edge of reality and fantasy",
+          "meta": "TEDxIEMadrid, June 2019",
+          "video": "pJxZUqJqn6c",
+          "image": "/assets/tedx-iemadrid-2019.webp",
+          "url": "https://www.youtube.com/watch?v=pJxZUqJqn6c",
+          "label": "Watch on YouTube, 14 min"
+        },
+        {
+          "text": "AI's Transformative Power: Insights from the VI 5G Observatory.",
+          "title": "“AI is a tool, but right now the problem is managing expectations.”",
+          "meta": "EL ESPAÑOL, VI Observatorio 5G, Madrid, July 2025",
+          "image": "/assets/press-elespanol-panel.webp",
+          "url": "https://www.elespanol.com/eventos/2025/vi-observatorio-5g/20250702/espana-enfrenta-gran-reto-pequenas-medianas-empresas-incorporen-ia/1003743830696_0.html",
+          "label": "Read the coverage (Spanish)"
+        },
+        {
+          "text": "Panelist for When AI Makes Discovery Easy, Product Decisions Get Harder (Product People)."
+        },
+        {
+          "text": "The Accidental Product Manager, with an Amazon senior product manager."
+        }
+      ]
+    },
+    "skills": {
+      "expertise": [
+        "Platform product management",
+        "Applied AI and agentic products",
+        "Product P&L",
+        "Go-to-market",
+        "Pricing and monetization",
+        "Team leadership",
+        "Experimentation",
+        "AI transformation"
+      ],
+      "toolkit": [
+        "SQL",
+        "Python",
+        "Agent orchestration and MCP",
+        "LLMs, Graph and hybrid RAG",
+        "Retrieval grounding",
+        "Fine-tuning",
+        "APIs and microservices",
+        "On-premises and air-gapped deployment",
+        "A/B testing",
+        "Redshift and Tableau",
+        "Figma",
+        "Claude Code"
+      ],
+      "languages": [
+        "English (native)",
+        "Hindi (native)",
+        "Spanish (professional working proficiency)"
+      ]
+    },
+    "contact": {
+      "intro": "I am happy to talk about product leadership roles, what you are building with AI or teaching. Email is the quickest way to reach me.",
+      "email": "pkumar13@mit.edu",
+      "linkedin": "https://www.linkedin.com/in/pkumarpmleader",
+      "github": "https://github.com/pkumar1301",
+      "location": "Cambridge, MA"
+    }
+  }
+}

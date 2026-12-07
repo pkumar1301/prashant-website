@@ -7,7 +7,7 @@ frontend:
     build:
       commands:
         - rm -rf public && mkdir public
-        - cp -R index.html styles.css main.js favicon.svg robots.txt sitemap.xml prashant-kumar.vcf 404.html assets articles public/
+        - cp -R index.html styles.css main.js favicon.svg robots.txt sitemap.xml prashant-kumar.vcf 404.html assets articles about work experience portfolio mit-sloan teaching contact public/
   artifacts:
     baseDirectory: public
     files:
