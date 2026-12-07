@@ -22,6 +22,9 @@ python3 -m http.server 4173
 - Talks, press and writing is the `<ul class="rail">` list in `index.html`,
   newest first. A new item needs a 960x540 or 960x720 `.webp` in `assets/` and a
   link that has been checked to load.
+- Portfolio is the `<ul class="builds">` list in `index.html`. Each build has a
+  960x720 `.webp` in `assets/` (`portfolio-*.webp`), a play link when it is live,
+  and a GitHub link. Jungle Soldier 3D is left out on purpose.
 - Contact details for "Save contact" live in `scripts/build-vcard.mjs`. After
   editing them, run `node scripts/build-vcard.mjs` and commit the new
   `prashant-kumar.vcf`. The phone number is left out on purpose until he

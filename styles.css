@@ -257,6 +257,80 @@ main > section { padding-inline: var(--gutter); }
 
 .now p:not(.now-lede) { max-width: var(--measure); color: #b9bfd6; }
 
+/* ---------- portfolio ---------- */
+
+.portfolio {
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-block: clamp(72px, 10vw, 130px) 0;
+}
+
+.portfolio-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr);
+  gap: 16px clamp(32px, 6vw, 96px);
+  align-items: end;
+  margin-bottom: 40px;
+}
+
+.portfolio h2 {
+  font: 300 clamp(30px, 3.4vw, 46px)/1.05 var(--serif);
+  letter-spacing: -0.015em;
+}
+
+.portfolio-head p { max-width: var(--measure); color: var(--ink-2); }
+
+.builds {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 56px 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.build { display: flex; flex-direction: column; }
+
+.build-media img {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  object-fit: cover;
+  background: var(--paper-2);
+  transition: filter 0.3s;
+}
+.build-media:hover img { filter: brightness(0.92); }
+
+.build-meta {
+  margin-top: 18px;
+  font-size: 13px;
+  color: var(--ink-3);
+}
+
+.build-title {
+  margin-top: 6px;
+  font: 400 24px/1.22 var(--serif);
+  letter-spacing: -0.005em;
+}
+.build-title a { text-decoration: none; }
+.build-title a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+.build-desc {
+  margin-top: 10px;
+  max-width: var(--measure);
+  font-size: 16px;
+  color: var(--ink-2);
+}
+
+.build-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 14px;
+  font-size: 14px;
+}
+.build-links a { color: var(--cobalt); text-decoration: none; }
+.build-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
 /* ---------- talks, press and writing ---------- */
 
 .appearances {
@@ -576,6 +650,7 @@ a.item-source:hover { text-decoration: underline; }
   .figures div:nth-child(3) { padding-left: 0; border-left: 0; }
   .figures div:nth-child(n + 3) { margin-top: 28px; }
   .experience { grid-template-columns: 1fr; }
+  .portfolio-head { grid-template-columns: 1fr; }
   .learning { grid-template-columns: 1fr 1fr; }
 }
 
@@ -627,6 +702,8 @@ a.item-source:hover { text-decoration: underline; }
   .figures div { padding-right: 12px; }
   .figures div + div { padding-left: 14px; }
   .figures dt { font-size: 32px; }
+
+  .builds { grid-template-columns: 1fr; gap: 48px; }
 
   .rail { grid-auto-columns: 82%; gap: 18px; }
   .rail-controls { display: none; }
