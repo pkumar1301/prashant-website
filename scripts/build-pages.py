@@ -48,7 +48,7 @@ PERSON = {
     "@type": "Person",
     "name": "Prashant Kumar",
     "url": BASE + "/",
-    "image": BASE + "/assets/prashant-kumar-portrait.jpg",
+    "image": BASE + "/assets/pk-portrait-casual.jpg",
     "jobTitle": "Founding Product Lead",
     "worksFor": {"@type": "Organization", "name": "Crafting Tomorrow"},
     "alumniOf": [
@@ -74,7 +74,7 @@ def head(path, title, description, extra=""):
   <title>{e(title)}</title>
   <meta name="description" content="{e(description)}">
   <link rel="canonical" href="{url}">
-  <meta name="theme-color" content="{'#6f7590' if path == '/' else '#eeeff4'}">
+  <meta name="theme-color" content="{'#c19a78' if path == '/' else '#eeeff4'}">
 
   <meta property="og:type" content="{'profile' if path == '/' else 'website'}">
   <meta property="og:url" content="{url}">
@@ -297,15 +297,15 @@ def home():
     )
     c = SITE["contact"]
     extra = (
-        '  <link rel="preload" as="image" href="/assets/prashant-kumar-portrait.webp" type="image/webp">\n'
+        '  <link rel="preload" as="image" href="/assets/pk-portrait-casual.webp" type="image/webp">\n'
         f'  <script type="application/ld+json">\n{json.dumps(PERSON, ensure_ascii=False, indent=2)}\n  </script>\n'
     )
     html = head("/", m["site_title"], m["meta_description"], extra)
     html += f"""
   <header class="cover">
     <picture class="cover-photo">
-      <source type="image/webp" srcset="/assets/prashant-kumar-portrait-720.webp 720w, /assets/prashant-kumar-portrait.webp 1200w" sizes="(max-width: 760px) 100vw, 60vw">
-      <img src="/assets/prashant-kumar-portrait.jpg" alt="Portrait of Prashant Kumar" width="1200" height="1500" fetchpriority="high">
+      <source type="image/webp" srcset="/assets/pk-portrait-casual-720.webp 720w, /assets/pk-portrait-casual.webp 1122w" sizes="(max-width: 760px) 100vw, 60vw">
+      <img src="/assets/pk-portrait-casual.jpg" alt="Portrait of Prashant Kumar" width="1122" height="1402" fetchpriority="high">
     </picture>
 
     <nav class="cover-nav" aria-label="Pages">

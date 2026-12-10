@@ -1,12 +1,12 @@
 /* Prashant Kumar, personal site.
    The cover is painted in the studio backdrop of his portrait (sampled from the
-   photo: darker slate at the top, lighter lilac-grey at the bottom), so the
-   photo has no edge. Everything after the cover is quiet: cool paper, the navy
+   photo: a warm tan, a touch darker at the top), so the photo has no edge.
+   The contact section and footer reuse it to close the page. Everything after the cover is quiet: cool paper, the navy
    of the suit for ink, the cobalt of the tie only for links and focus. */
 
 :root {
-  --backdrop-top: #6f7590;
-  --backdrop-bottom: #b3b6ce;
+  --backdrop-top: #c19a78;
+  --backdrop-bottom: #c8a384;
   --paper: #eeeff4;
   --paper-2: #e3e5ed;
   --ink: #151c33;
@@ -75,7 +75,7 @@ p { margin: 0; }
   position: relative;
   min-height: 100svh;
   overflow: hidden;
-  background: linear-gradient(180deg, var(--backdrop-top) 0%, #9397b2 45%, var(--backdrop-bottom) 100%);
+  background: linear-gradient(180deg, var(--backdrop-top) 0%, #c9a385 45%, var(--backdrop-bottom) 100%);
   color: var(--ink);
 }
 
@@ -108,7 +108,7 @@ p { margin: 0; }
   font: 400 22px/1 var(--serif);
   letter-spacing: 0.02em;
   text-decoration: none;
-  color: #f4f5fa;
+  color: var(--ink);
 }
 
 .cover-nav ul {
@@ -121,7 +121,7 @@ p { margin: 0; }
 
 .cover-nav ul a {
   font-size: 14px;
-  color: #eef0f7;
+  color: var(--ink);
   text-decoration: none;
   opacity: 0.85;
 }
@@ -936,7 +936,8 @@ a.item-source:hover { text-decoration: underline; }
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
-    padding-top: 0;
+    /* room for the page links, so they never cross the face */
+    padding-top: calc(96px + env(safe-area-inset-top, 0px));
   }
 
   .cover-photo img {
@@ -945,8 +946,8 @@ a.item-source:hover { text-decoration: underline; }
     width: 118%;
     margin-left: auto;
     margin-right: -9%;
-    -webkit-mask-image: linear-gradient(180deg, #000 52%, transparent 88%);
-    mask-image: linear-gradient(180deg, #000 52%, transparent 88%);
+    -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 9%, #000 52%, transparent 88%);
+    mask-image: linear-gradient(180deg, transparent 0, #000 9%, #000 52%, transparent 88%);
   }
 
   .cover-text {
@@ -959,7 +960,7 @@ a.item-source:hover { text-decoration: underline; }
 
   /* where the name still crosses the suit, cut each letter out of it */
   .cover-name span {
-    -webkit-text-stroke: 0.06em #a9acc4;
+    -webkit-text-stroke: 0.06em #c8a384;
     paint-order: stroke fill;
   }
 
